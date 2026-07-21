@@ -1,0 +1,23 @@
+/* 1. Target the entire scrollbar */
+::-webkit-scrollbar {
+  width: 10px; /* Width of the vertical scrollbar */
+}
+
+/* 2. The Track (The "white container" you want to remove) */
+::-webkit-scrollbar-track {
+  background: transparent; /* Makes the background invisible */
+}
+
+/* 3. The Thumb (The part you drag) */
+::-webkit-scrollbar-thumb {
+  background: #333; /* Dark gray */
+  border-radius: 5px;
+  border: 2px solid #161226; /* Creates a "gap" effect for a pro look */
+}
+
+/* 4. Thumb hover effect */
+::-webkit-scrollbar-thumb:hover {
+  background: #444; 
+  cursor: pointer;
+}
+
