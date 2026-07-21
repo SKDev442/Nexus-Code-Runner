@@ -48,7 +48,7 @@ function App() {
    else{
     let obj= {
      theme: 'dark',
-     fontSize: '1.2rem',
+     fontSize: '20',
      fontFamily: '"Fira Code", monospace',
      inputChar:','
   }

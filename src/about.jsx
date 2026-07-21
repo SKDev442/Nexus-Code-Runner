@@ -41,7 +41,7 @@ export default function About(){
           {/* Conceptual Tech Graphics Card */}
           <div className="relative group overflow-hidden rounded-2xl border border-white/10 bg-white/5 p-1">
             <img 
-              src="https://www.goodwall.io/blog/wp-content/uploads/2023/05/best-coding-websites.jpg" 
+              src={"https://images.stockcake.com/public/6/6/3/6631630c-ddec-48ee-bdab-ed1b2360c313_large/coding-at-night-stockcake.jpg"} 
               alt="Digital Abstract Geometric Vector Waves Design representing SK Productions innovations" 
               className="rounded-xl object-cover w-full h-64"
             />
@@ -63,7 +63,7 @@ export default function About(){
                 <div className="w-full h-full rounded-full bg-[#2e0854] overflow-hidden flex items-center justify-center">
                   {/* Swap src with real photograph asset later */}
                   <img 
-                    src={''} 
+                    src={'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsseGJg_ehhLOcmHBwTw4rX2rvzrNH-7UF4R97ibnDFimNC4pYb7cNxK-Q&s=10'} 
                     alt="Syed Kamran Zaidi Executive Headshot Portrait" 
                     className="w-75 h-60 object-cover"
                   />

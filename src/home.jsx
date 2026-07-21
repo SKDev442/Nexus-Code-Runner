@@ -15,7 +15,7 @@ const Home = () => {
           NEXUS EDITOR
         </h1>
         <p className="max-w-xl text-gray-400 text-lg mb-10 leading-relaxed">
-          A high-velocity development utility. Experience low-latency execution and seamless interface fluidity for your most demanding projects.
+          A performance development utility. Experience low-latency execution and seamless comfort  for your most demanding projects.
         </p>
 
         <div className="flex gap-4">
@@ -25,9 +25,7 @@ const Home = () => {
           >
             Show Categories
           </button>
-          <button className="px-8 py-3 bg-gray-800 hover:bg-gray-700 rounded-md font-semibold transition-all">
-            DOCUMENTATION
-          </button>
+          
         </div>
       </div>
 
